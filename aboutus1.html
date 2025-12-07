@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Demo::Home</title>
+<!--
+Setting logo for title bar and image size should be 50X50.
+-->
+<link rel="shortcut icon" href="IMAGES/favicon.png" type="image/x-icon">
+<!-- 
+viewport to make your website look good on all devices.
+width=device-width:Depending on width of the device it takes width.
+initial-scale=1.0:sets the initial zoom level when the page is first loaded by the browser.
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- 
+Linking Externall css file and 
+media=all :Used for all media type devices.
+-->
+<link href="CSS/style.css" rel="stylesheet" type="text/css" media="all" />
+</head>
+<body>
+<!--header-->
+<header>
+  <a href="#" class="logo"><img src="IMAGES/logo.png"/>Online Project Demo</a>
+  <div class="header-right">
+  <a>Email ID:Project@gmail.com,Contact No:1234567890</a>
+  </div>
+</header>
+<!-- end of header-->
+<!--menu/navigation bar-->
+<nav class="navbar">
+  <a  href="index.html">HOME</a>
+  <a  class="active1" href="aboutus.html">ABOUT US</a>
+  <a  href="contactus1.html">CONTACT US</a>
+  
+  <div class="dropdown">
+    <button class="dropbtn">SIGNUP
+     
+    </button>
+    <div class="dropdown-content">
+      <a href="signup.html">Customer Signup</a>
+      <a href="signup.html">Seller Signup</a>
+     
+    </div>
+  </div>
+<div class="dropdown">
+    <button class="dropbtn">SIGNIN
+     
+    </button>
+    <div class="dropdown-content">
+      <a href="adminsignin.html">Admin Signin</a>
+      <a href="customersignin.html">Customer Signin</a>
+      <a href="customersignin.html">Seller Signin</a>
+    </div>
+  </div>  
+</nav>
+<!--end of menu/navigation bar-->
+<!-- aboutus code-->
+ <section style="background-image:url('IMAGES/1.jpg');background-repeat:no-repeat;">
+  <h1>About Us Page</h1>
+  <p>Some text about who we are and what we do.</p>
+  <p>Resize the browser window to see that this page is responsive by the way.</p>
+</section>
+<h2 style="text-align:center">Our Team</h2>
+<div class="row">
+  <div class="column">
+    <div class="card1">
+      <img src="IMAGES/team1.jpg" alt="Satya Nadella" style="width:100%" >
+      <div class="container1">
+        <h2 style="color:red;">Satya Nadella</h2>
+        <p class="title">CEO</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>Satya@example.com</p>
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card1">
+      <img src="images/team2.jpg" alt="Bill Gate" style="width:100%">
+      <div class="container1">
+        <h2 style="color:red;">Bill Gate</h2>
+        <p class="title">Founder</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>Bill@example.com</p>
+        
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card1">
+      <img src="IMAGES/team3.jpg" alt="Ravi Kumar" style="width:100%">
+      <div class="container1">
+        <h2 style="color:red;">Ravi Kumar</h2>
+        <p class="title">MD</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>Ravi@example.com</p>
+        
+      </div>
+    </div>
+  </div>
+
+
+  </div>
+
+<!--footer -->
+<footer>
+  <p>&copy; 2022 Project Title Demo. All rights reserved | Design by Prof.Santosh Khot(Mob-9008859518).</p>
+</footer> 
+<!--end of footer --> 
+</body>
+</html>

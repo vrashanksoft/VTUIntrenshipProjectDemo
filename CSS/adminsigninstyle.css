@@ -1,0 +1,99 @@
+/****-----start-body----****/
+body
+{
+	background:#F7AD00;
+ 	font-family: 'Open Sans', sans-serif;
+
+}
+.login-form 
+{
+	background:#eee;
+	width: 30%;
+	margin:9% auto 4% auto;
+ 	position: relative;
+ 	border-radius: 20px;
+	background-color:red;
+	
+}
+
+.head {
+	position: absolute;
+	top:-15%;
+	left: 35%;
+}
+.head img {
+	border-radius:50%;
+	
+	border:6px solid black;
+}
+.main{
+	position:relative;
+	
+}
+.main h1{
+	font-size:25px;
+	color:#676767;
+	font-family: 'Open Sans', sans-serif;
+	font-weight:400;
+	padding-top: 19%;
+	text-align: center;
+}
+.main form {
+	width: 80%;
+	margin: 0 auto;
+	padding: 6% 0 9% 0;
+}
+.main p {
+text-align: center;
+}
+.main form p a {
+	color: #888;
+	font-family: 'Open Sans', sans-serif;
+}
+form p a:hover {
+	color:#21A957;
+}
+ input[type="text"], input[type="password"]{
+	text-align:left;
+	position: relative;
+	width:92%;
+	padding:3%;
+	background:white;
+	margin-bottom: 6%;
+	font-family: 'Open Sans', sans-serif;
+	color: red;
+	font-weight:600;
+	font-size: 16px;
+	outline: none;
+	border: none;
+	border-radius: 5px;
+	border:1px solid black;
+	
+}
+ input[type="text"]:hover, input[type="password"]:hover{
+ 	border:1px solid blue;
+	transition:0.5m;/* text box boder will shows slowely*/
+ 	
+ }
+input[type="submit"]
+{
+	width: 99%;
+	padding: 3%;
+	margin-bottom: 8%;
+	background: #21A957;
+	font-family: 'Open Sans', sans-serif;
+	color: #ECECEC;
+	box-shadow: inset 0px 0px 10px #666464;
+	font-size: 20px;
+	outline: none;
+	border: none;
+	cursor: pointer;
+	font-weight:500;
+	border-radius: 5px;
+}
+input[type="submit"]:hover{
+	background:balck;
+	color:red;
+}
+
+

@@ -1,0 +1,66 @@
+
+
+/* Add padding to containers */
+.container3 {
+	margin-top:20px;
+	padding:16px;
+	border-style: solid;
+	border-color: coral;
+    background-color: rgb(149, 219, 234);
+	border-radius:10px;
+}
+
+.searchdiv {
+   border-style: solid;
+   border-color: rgb(11, 98, 109);
+   border-radius:10px;
+   color: #301331;
+   padding:10px;
+
+}
+.searchdiv input[type=date],input[type=month],select,input[type=submit] {
+  width: 80px;
+  padding: 15px;
+  margin: 5px 0 10px 0;
+  border: none;
+  background: #e8b0b0;
+}
+.searchdiv input[type=date]:focus,input[type=month]:focus,select:focus,input[type=submit]:focus {
+    background: #e2c90e;
+}
+.searchdiv input[type=submit]{
+     cursor: pointer;
+}
+
+
+/* Overwrite default styles of hr */
+hr {
+  border: 1px solid #d833de;
+  margin-bottom: 25px;
+}
+.container3 table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid #8ac7ed;
+  
+}
+.container3 th {
+  text-align: left;
+  padding: 16px;
+  background-color:#f0da0f;
+  color:white;
+}
+.container3 td {
+  text-align: left;
+  padding: 16px;
+}
+
+.container3 tr:nth-child(even) {
+  background-color: #edd2e5;
+}
+.container3 tr:nth-child(odd) {
+  background-color: #e5b4be;
+}
+
+/* end code of view product css*/

@@ -1,0 +1,49 @@
+
+
+/* Add padding to containers */
+.AddProductcontainer{
+	padding:16px;
+	border-style: solid;
+	border-color: coral;
+    margin-top: 15px;
+    color: black;
+    background-color: rgb(239, 227, 199);
+}
+
+/* Full-width input fields */
+input[type=text],input[type=file],input[type=password],textarea,select {
+  width: 90%;
+  padding: 15px;
+  margin: 5px 0 10px 0;
+  border: none;
+  background: #e8b0b0;
+}
+
+input[type=text]:focus,input[type=file]:focus,input[type=password]:focus,textarea:focus,select:focus {
+  background-color: rgb(237, 119, 178);
+
+}
+
+/* Overwrite default styles of hr */
+hr {
+  border: 1px solid rgb(236, 136, 30);
+  margin-bottom: 25px;
+}
+
+/* Set a style for the submit button */
+.btn {
+  background-color: #ab3840;
+  color: white;
+  padding: 16px 20px;
+  margin: 8px 25px; 
+  border: none;
+  cursor: pointer;
+  width: 40%;
+  
+  opacity: 0.7;
+}
+
+.btn:hover {
+  opacity: 1;
+}
+

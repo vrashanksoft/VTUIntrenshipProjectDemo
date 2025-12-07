@@ -1,0 +1,68 @@
+
+* {
+  box-sizing: border-box;
+}
+/* Add padding to containers */
+.container3 {
+	padding:16px;
+	border-style: solid;
+	border-color: coral;
+    margin-left:400px;
+    margin-right:400px;
+    background-color: rgb(196, 230, 137);
+}
+
+/* Full-width input fields */
+input[type=text], input[type=password],input[type=file],textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+ border: none;
+  background: #dd6a6a;
+}
+
+input[type=text]:focus, input[type=password]:focus,input[type=file]:focus,textarea:focus {
+  background-color: rgb(206, 37, 121);
+  outline: none;
+}
+
+/* Overwrite default styles of hr */
+hr {
+  border: 1px solid blue;
+  margin-bottom: 25px;
+}
+
+/* Set a style for the submit button */
+.registerbtn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px 20px;
+  margin: 8px 0; 
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  opacity: 0.4;
+}
+
+.registerbtn:hover {
+  opacity: 1;
+}
+
+/* Add a blue text color to links */
+a {
+  color: dodgerblue;
+}
+
+/* Set a grey background color and center the text of the "sign in" section */
+.signin {
+  background-color: #e64f9d;
+  text-align: center;
+}
+.container4 {
+  padding:16px;
+	border-style: solid;
+	border-color: rgb(213, 244, 61);
+    margin-left:400px;
+    margin-right:400px;
+    background-color: rgb(222, 180, 100);
+}
